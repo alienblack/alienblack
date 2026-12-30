@@ -15,12 +15,6 @@ struct Rishank {
 
 ---
 
-### 🚀 Main project: Market Data Engine
-
-A C++20 engine for replaying a full NASDAQ ITCH 5.0 trading day. It parses the binary feed in place, rebuilds the order book of every stock and streams each best bid and ask change to a market-making strategy thread through a lock-free single-producer, single-consumer queue. The per-message path is free of heap allocation (open-addressing hash map and memory pool), and every book is checked against a reference implementation.
-
-*The repository is private for now and will be made public soon.*
-
 ### ⚡ Algorithms and optimisation
 
 | Project | What it does |
@@ -33,6 +27,7 @@ A C++20 engine for replaying a full NASDAQ ITCH 5.0 trading day. It parses the b
 
 | Project | What it does |
 | --- | --- |
+| **Market Data Engine** | C++20 engine for replaying a full NASDAQ ITCH 5.0 trading day. Parses the binary feed in place, rebuilds every stock's order book and streams each best bid and ask change to a market-making strategy thread through a lock-free queue, with no heap allocation per message. (Private repository) |
 | [**Intraday Momentum (SPY)**](https://github.com/alienblack/Intraday-Momentum-Strategy-SPY-ETF-Python-) | Event-driven backtester on 1-minute SPY data with time-of-day noise bands, VWAP trailing stops and volatility-targeted sizing. Reports Sharpe, max drawdown and alpha/beta. |
 | [**team19-asset-data**](https://github.com/alienblack/team19-asset-data) | SA Power Networks capstone that I led. An imputation benchmark over about 1.5M values, a Gaussian mixture (EM) imputer and a split-conformal confidence layer with a 90% coverage guarantee. |
 | [**LLM phishing fairness**](https://github.com/alienblack/llm-phishing-fairness-evaluation) | Audit of 15 open-weight LLMs for bias in phishing-susceptibility judgements. Statistical tests found a significant persona-order bias. |
