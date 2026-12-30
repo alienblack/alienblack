@@ -15,6 +15,12 @@ struct Rishank {
 
 ---
 
+### 🚀 Main project: Market Data Engine
+
+A C++20 engine for replaying a full NASDAQ ITCH 5.0 trading day. It parses the binary feed in place, rebuilds the order book of every stock and streams each best bid and ask change to a market-making strategy thread through a lock-free single-producer, single-consumer queue. The per-message path is free of heap allocation (open-addressing hash map and memory pool), and every book is checked against a reference implementation.
+
+*The repository is private for now and will be made public soon.*
+
 ### ⚡ Algorithms and optimisation
 
 | Project | What it does |
